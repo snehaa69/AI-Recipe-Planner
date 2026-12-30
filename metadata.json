@@ -1,0 +1,6 @@
+{
+  "name": "SmartChef AI – Your Personal Recipe Planner",
+  "description": "Discover. Cook. Eat Healthy. Multilingual smart cooking assistant with AI recipe generation, weekly meal planning, nutrition tracking, and document-grounded culinary knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
